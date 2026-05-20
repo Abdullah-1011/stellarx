@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-stellar-dark: #0a0a0f;
+  --color-stellar-dark-2: #12121a;
+  --color-stellar-dark-3: #1a1a2e;
+  --color-stellar-purple: #7c3aed;
+  --color-stellar-neon: #a855f7;
+  --color-stellar-light: #c084fc;
+  --color-stellar-glow: #a855f780;
+  --color-stellar-text: #f8fafc;
+  --color-stellar-muted: #94a3b8;
+  --color-stellar-border: #1e1e32;
+  --font-sans: var(--font-geist-sans);
+  --font-arabic: var(--font-noto-kufi);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-stellar-dark);
+    color: var(--color-stellar-text);
+    font-family: var(--font-sans);
+  }
+
+  [dir="rtl"] body {
+    font-family: var(--font-arabic), var(--font-sans);
+  }
+}
+
+@layer components {
+  .glow {
+    box-shadow: 0 0 20px var(--color-stellar-glow);
+  }
+
+  .glow-text {
+    text-shadow: 0 0 10px var(--color-stellar-glow);
+  }
+
+  .gradient-border {
+    position: relative;
+    border-radius: 0.75rem;
+  }
+
+  .gradient-border::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, var(--color-stellar-purple), transparent, var(--color-stellar-neon));
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+
+  .glass {
+    background: rgba(18, 18, 26, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--color-stellar-border);
+  }
+}

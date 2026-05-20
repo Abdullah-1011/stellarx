@@ -1,0 +1,95 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "contact": "Contact",
+    "language": "العربية"
+  },
+  "hero": {
+    "title": "We Turn Ideas Into",
+    "titleAccent": "Digital Brilliance",
+    "subtitle": "A full-service marketing and design agency — helping your brand shine in the digital world",
+    "cta": "Get Started",
+    "ctaSecondary": "View Our Work"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive creative solutions to grow your brand",
+    "marketing": "Digital Marketing",
+    "web": "Web Development",
+    "social": "Social Media Design",
+    "print": "Print Design",
+    "motion": "Motion Graphics",
+    "video": "Video Editing",
+    "marketing_desc": "Integrated marketing campaigns that boost sales and expand your brand reach",
+    "web_desc": "Professional, fast, responsive websites for all devices",
+    "social_desc": "Engaging designs that make your brand stand out on social platforms",
+    "print_desc": "Professional print designs for business and advertising materials",
+    "motion_desc": "Creative animations and motion graphics that tell your story uniquely",
+    "video_desc": "Professional video editing for commercials, events, and social content"
+  },
+  "stats": {
+    "projects": "Projects Done",
+    "clients": "Happy Clients",
+    "years": "Years Experience",
+    "services": "Services Offered"
+  },
+  "portfolio": {
+    "title": "Our Work",
+    "subtitle": "We take pride in every project we deliver",
+    "viewAll": "View All"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "The StellarX Story",
+    "paragraph1": "StellarX is a full-service marketing and design agency, blending creativity with technology to deliver distinctive digital solutions. We believe a strong brand starts with a clear vision and exceptional design.",
+    "paragraph2": "We offer digital marketing, web development, social media design, print design, motion graphics, and video editing — all under one roof for a seamless experience.",
+    "mission": "Our Mission",
+    "missionText": "Empower brands to shine in the digital world through innovative creative solutions that deliver real results.",
+    "vision": "Our Vision",
+    "visionText": "To be the leading agency in the region for integrated marketing and design solutions."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch and start your project",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Your Message",
+    "service": "Service Needed",
+    "send": "Send",
+    "success": "Your message has been sent successfully! We'll get back to you soon.",
+    "or": "Or contact us directly"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "description": "A full-service marketing, design, and creative production agency"
+  },
+  "service_detail": {
+    "marketing_title": "Digital Marketing",
+    "marketing_desc1": "We deliver integrated digital marketing campaigns that achieve your business goals. From SEO to paid ads on Google and social platforms, we have the expertise and strategies to multiply your reach and sales.",
+    "marketing_desc2": "We don't just advertise — we build data-driven marketing strategies to ensure every dollar you spend delivers the highest ROI.",
+    "web_title": "Web Development",
+    "web_desc1": "We build professional websites that combine stunning design with high performance. Whether you need a company site, e-commerce store, or interactive platform — we have the right solution.",
+    "web_desc2": "We use the latest technologies like Next.js to ensure blazing speed, smooth user experience, and excellent search engine visibility.",
+    "social_title": "Social Media Design",
+    "social_desc1": "Creative designs that grab attention and enhance your brand presence on social media platforms. We deliver consistent, fresh designs that match your brand identity.",
+    "social_desc2": "From daily posts to ad designs and full campaigns — we create visual content that drives engagement and grows followers.",
+    "print_title": "Print Design",
+    "print_desc1": "Professional print designs that elevate your brand's printed identity. We deliver premium designs for business, advertising, and packaging materials.",
+    "print_desc2": "We pay attention to the finest details and choose the best colors and materials to ensure your printed materials leave an unforgettable impression.",
+    "motion_title": "Motion Graphics",
+    "motion_desc1": "We turn your ideas into creative animated videos that convey your message clearly and engagingly.",
+    "motion_desc2": "From product explainers to brand animations — we create visual content that captivates your audience and achieves your marketing goals.",
+    "video_title": "Video Editing",
+    "video_desc1": "We offer professional video editing services for commercial, corporate, and event content. We transform raw footage into publication-ready videos of the highest quality.",
+    "video_desc2": "Our team specializes in video editing, color grading, visual effects, and creative montage tailored to your needs."
+  },
+  "cta": {
+    "title": "Ready to Launch Your Brand?",
+    "subtitle": "Contact us today and start your journey with StellarX",
+    "button": "Start Your Project"
+  }
+}
